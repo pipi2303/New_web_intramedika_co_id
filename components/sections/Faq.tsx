@@ -64,7 +64,7 @@ export default function Faq() {
             </p>
           </article>
         </div>
-        <p className="mt-10 text-center text-slate-500">
+        {/* <p className="mt-10 text-center text-slate-500">
           {t("Punya pertanyaan lain?")}{" "}
           <a
             href="mailto:inquiry@intramedika.co.id?subject=Pertanyaan%20tentang%20Intramedika"
@@ -72,7 +72,7 @@ export default function Faq() {
           >
             {t("Email kami langsung →")}
           </a>
-        </p>
+        </p> */}
       </div>
     </section>
   );
