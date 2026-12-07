@@ -25,7 +25,7 @@ export default function Footer() {
                 {t("Jadwalkan demo gratis dan lihat bagaimana Intramedika menghubungkan seluruh layanan kesehatan Anda.")}
               </p>
             </div>
-            <Link
+            {/* <Link
               href="/#kontak"
               onClick={(e) => {
                 e.preventDefault();
@@ -34,7 +34,7 @@ export default function Footer() {
               className="self-start md:self-auto inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#0b5d2e] font-bold shadow-lg hover:bg-[#eaf7ee] transition whitespace-nowrap"
             >
               {t("Jadwalkan Demo")} <Icon name="arrow-right" className="w-5 h-5" />
-            </Link>
+            </Link> */}
           </div>
         </div>{" "}
         <div className="pt-14 pb-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">

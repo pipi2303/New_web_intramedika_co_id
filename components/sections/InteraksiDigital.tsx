@@ -29,7 +29,7 @@ export default function InteraksiDigital() {
                 "Dari telehealth dan portal pasien hingga pengingat personal dan pemantauan setelah pasien pulang — Intramedika menghubungkan pasien dan tenaga kesehatan di setiap titik, kapan pun dan di mana pun.",
               )}
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            {/* <div className="mt-8 flex flex-wrap gap-4">
               <a
                 href="#kontak"
                 className="inline-flex items-center px-10 py-4 rounded-full font-bold text-white bg-gradient-to-r from-g6 to-g9 shadow-lg hover:shadow-xl transition"
@@ -40,7 +40,7 @@ export default function InteraksiDigital() {
               >
                 {t("Jadwalkan Demo →")}
               </a>
-            </div>
+            </div> */}
           </div>
           <div className="relative lg:pt-[69px]">
             <span className="hidden lg:block absolute left-0 top-[69px] bottom-0 right-6 border-l-2 border-b-2 border-g6 rounded-bl-[90px]" />

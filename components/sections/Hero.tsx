@@ -37,7 +37,7 @@ export default function Hero() {
             "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, karya anak bangsa, standard global, memenuhi regulasi lokal.",
           )}
         </p>{" "}
-        <a
+        {/* <a
           href="#kontak"
           className="mt-8 lg:mt-[4.85vw] inline-flex items-center gap-3 lg:gap-[1.5vw] px-6 py-3 lg:pl-[0.6vw] lg:pr-[1.5vw] lg:py-0 lg:h-[3.15vw] whitespace-nowrap rounded-xl bg-[#0e8a1e]  text-white font-bold text-base lg:text-[1.15vw] shadow-lg hover:bg-dk transition"
           onClick={(e) => {
@@ -46,7 +46,7 @@ export default function Hero() {
           }}
         >
           {t("Jadwalkan Demo")} <Icon name="arrow-right" className="w-5 h-5 lg:w-[1.4vw] lg:h-[1.4vw]" />
-        </a>{" "}
+        </a>{" "} */}
         <div className="mt-8 lg:mt-[2.05vw] flex flex-wrap gap-3 lg:gap-[1vw]">
           <div className="rounded-xl lg:rounded-[0.7vw] bg-[#0e8a1e] text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
             <span aria-hidden="true" className="grid place-items-center w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] rounded-full bg-white shrink-0 p-[5px] lg:p-[0.3vw]">
