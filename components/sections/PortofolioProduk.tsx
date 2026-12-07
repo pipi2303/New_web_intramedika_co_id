@@ -162,7 +162,7 @@ export default function PortofolioProduk() {
                 </span>
                 <div className="leading-tight">
                   <span className="block text-xs font-extrabold text-g6">{t("Intramedika")}</span>
-                  <b className="block text-base sm:text-lg font-extrabold text-navy">{t("BPJS CLaim Optimizer")}</b>
+                  <b className="block text-base sm:text-lg font-extrabold text-navy">{t("BPJS Claim Optimizer")}</b>
                 </div>
               </div>
               <div className="rounded-full bg-white border border-slate-100 shadow-[0_6px_18px_rgba(15,23,42,.08)] hover:shadow-[0_10px_26px_rgba(11,93,46,.16)] hover:-translate-y-0.5 transition flex items-center gap-4 sm:gap-5 pl-5 sm:pl-8 pr-5 py-3 min-h-[84px] lg:flex-1">

@@ -771,7 +771,7 @@ export const EN: Record<string, string> = {
   "Remote Patient Monitoring (RPM)": "Remote Patient Monitoring (RPM)",
   "Home Care Apps": "Home Care Apps",
   Catatan: "Notes",
-  "BPJS CLaim Optimizer": "BPJS CLaim Optimizer",
+  "BPJS Claim Optimizer": "BPJS Claim Optimizer",
   Pesan: "Message",
   "Data yang Anda berikan hanya digunakan untuk keperluan tindak lanjut oleh tim Intramedika. Kami menghormati privasi Anda dan tidak akan membagikan informasi kepada pihak ketiga tanpa izin Anda.":
     "The information you provide is used only for follow-up by the Intramedika team. We respect your privacy and will never share your information with third parties without your consent.",
