@@ -117,7 +117,7 @@ export default function Navbar() {
 
   return (
     <header id="topbar" className={`fixed top-0 inset-x-0 z-40${scrolled ? " scrolled" : ""}`}>
-      <div className="relative px-5 lg:px-[6.35vw] pt-7 pb-4 lg:pt-[1.7vw] lg:pb-[1.5vw] flex items-center justify-between gap-4 max-w-[1400px] mx-auto">
+      <div className="relative px-5 lg:px-[6.35vw] pt-7 pb-4 lg:pt-[1.7vw] lg:pb-[1.5vw] flex items-center justify-between gap-4">
         <Link
           href="/"
           onClick={toTop}
