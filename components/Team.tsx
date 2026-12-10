@@ -46,10 +46,10 @@ const TEAMS: Record<TeamKey, { intro: string; members: Member[] }> = {
         name: "Bambang H. Purnomo",
         role: "Head of Strategic Business Development",
         experience: [
-          "Former Director at Deloitte Consulting",
-          "Former Director KPMG Consulting",
-          "Former CEO Signet Pratama – TelkomSigma",
-          "Former CEO Sigma Solusi Integrasi – TelkomSigma",
+          "Director at Deloitte Consulting",
+          "Director KPMG Consulting",
+          "CEO Signet Pratama – TelkomSigma",
+          "CEO Sigma Solusi Integrasi – TelkomSigma",
         ],
         bio: [
           "Bambang H. Purnomo merupakan seorang profesional dan pemimpin senior dengan pengalaman panjang lebih dari 35 tahun dalam konsultasi manajemen, layanan advisory, pengembangan bisnis strategis, serta industri teknologi informasi dan telekomunikasi. Saat ini, beliau menjabat sebagai Kepala Pengembangan Bisnis Strategis PT Intramedika, dengan tanggung jawab dalam mengarahkan strategi pertumbuhan perusahaan, pengembangan kemitraan, serta penguatan posisi bisnis dalam ekosistem teknologi kesehatan Indonesia.",
@@ -63,9 +63,9 @@ const TEAMS: Record<TeamKey, { intro: string; members: Member[] }> = {
         name: "Tavri Deviyan",
         role: "Head of Health Informatics",
         experience: [
-          "Former Chief Information Officer, Pondok Indah Healthcare Group",
-          "Former IT Group Head, RS Pondok Indah",
-          "Former IT Manager, PT Mattel Indonesia",
+          "Chief Information Officer, Pondok Indah Healthcare Group",
+          "IT Group Head, RS Pondok Indah",
+          "IT Manager, PT Mattel Indonesia",
           "Business Development Manager, Sure Indonesia",
         ],
         bio: [
@@ -80,9 +80,9 @@ const TEAMS: Record<TeamKey, { intro: string; members: Member[] }> = {
         name: "dr. Abiathar, M.Sc",
         role: "VP Strategy & Healthcare Ecosystem Partnership",
         experience: [
-          "2000–2021 · Product Manager & National Sales Manager (NSM) · Industri Alat Kesehatan",
-          "2006–2011 · Product Manager · PT Mahakam Beta Farma",
-          "2006–2011 · Product Manager · Soho Pharmaceutical",
+          "Product Manager & National Sales Manager (NSM) · Industri Alat Kesehatan (2000–2021)",
+          "Product Manager · PT Mahakam Beta Farma (2006–2011)",
+          "Product Manager · Soho Pharmaceutical (2006–2011)",
         ],
         bio: [
           "dr. Abiathar, M.Sc merupakan seorang profesional di bidang kesehatan dengan pengalaman lebih dari dua dekade dalam industri alat kesehatan dan farmasi, khususnya pada pengembangan produk, strategi pemasaran, serta pengelolaan penjualan nasional. Saat ini, beliau menjabat sebagai Vice President Strategi & Kemitraan Ekosistem Layanan Kesehatan PT Intramedika, dengan fokus pada pengembangan strategi ekosistem layanan kesehatan, penguatan kemitraan strategis, serta kolaborasi dengan berbagai pemangku kepentingan dalam industri kesehatan.",
