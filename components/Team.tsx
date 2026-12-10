@@ -27,7 +27,7 @@ const TEAMS: Record<TeamKey, { intro: string; members: Member[] }> = {
       {
         photo: "/assets/tim/rivelino-hasugian-framed.webp",
         name: "Rivelino Hasugian",
-        role: "President Director",
+        role: "Chief Executive Officer",
         experience: [
           "Sales Director – Technology, Oracle Indonesia (2025–2026).",
           "Head of Sales – Cloud Platform, Public Sector, Oracle Indonesia (2018–2025).",
