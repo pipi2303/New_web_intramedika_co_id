@@ -706,6 +706,10 @@ export const EN: Record<string, string> = {
     "Experienced leaders driving Indonesia's digital health transformation.",
   "Para spesialis kesehatan kami yang mendukung transformasi layanan kesehatan digital Indonesia.":
     "Our healthcare specialists supporting Indonesia's digital healthcare transformation.",
+  "Lihat Profil": "View Profile",
+  "Dokter pemeriksa di Fullerton Health Indonesia di Jakarta": "Medical examiner at Fullerton Health Indonesia in Jakarta",
+  "Spesialis Kedokteran Penerbangan, Koordinator MCU, Dokter Medis": "Aviation Medicine Specialist, MCU Coordinator, Medical Doctor",
+  "Product Manager & National Sales Manager (NSM) · Industri Alat Kesehatan (2000–2021)": "Product Manager & National Sales Manager (NSM) · Medical Equipment Industry (2000–2021)",
   Foto: "Photo",
   "Jajaran Manajemen": "Management Team",
   "Jajaran Healthcare Specialists": "Healthcare Specialists",
