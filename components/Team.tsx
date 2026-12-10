@@ -9,6 +9,7 @@ type Member = {
   name: string;
   role: string;
   experience: string[];
+  hideExperienceHeading?: boolean;
   bio?: string[];
 };
 
@@ -44,7 +45,7 @@ const TEAMS: Record<TeamKey, { intro: string; members: Member[] }> = {
       {
         photo: "/assets/tim/bambang-h-purnomo-framed.webp",
         name: "Bambang H. Purnomo",
-        role: "Head of Strategic Business Development",
+        role: "Chief of Strategic Business Development & Portfolio",
         experience: [
           "Director at Deloitte Consulting",
           "Director KPMG Consulting",
@@ -61,7 +62,7 @@ const TEAMS: Record<TeamKey, { intro: string; members: Member[] }> = {
       {
         photo: "/assets/tim/tavri-deviyan-framed.webp",
         name: "Tavri Deviyan",
-        role: "Head of Health Informatics",
+        role: "Chief of Health Informatics",
         experience: [
           "Chief Information Officer, Pondok Indah Healthcare Group",
           "IT Group Head, RS Pondok Indah",
@@ -101,12 +102,27 @@ const TEAMS: Record<TeamKey, { intro: string; members: Member[] }> = {
         name: "Dr. dr. Lucy Widasari, M.Si",
         role: "Strategic Healthcare Innovation Advisor – Intramedika Board of Healthcare Excellence",
         experience: ["Peneliti, Dosen, Penulis, Dokter Medis"],
+        hideExperienceHeading: true,
+        bio: [
+          "Dr. dr. Lucy Widasari, M.Si merupakan seorang dokter, akademisi, peneliti, dan praktisi kesehatan masyarakat dengan pengalaman dalam bidang ilmu gizi, kesehatan ibu dan anak, serta pengembangan program kesehatan berbasis bukti. Saat ini, beliau menjabat sebagai Penasihat Inovasi Strategis Layanan Kesehatan pada Dewan Keunggulan Kesehatan Intramedika, dengan peran dalam memberikan perspektif keilmuan, rekomendasi strategis, serta arahan inovasi untuk pengembangan ekosistem layanan kesehatan yang terintegrasi dan berorientasi pada peningkatan kualitas kesehatan masyarakat.",
+          "Dalam perjalanan akademiknya, beliau menyelesaikan pendidikan kedokteran di Fakultas Kedokteran Universitas Kristen Indonesia (UKI), meraih gelar Magister Sains Ilmu Gizi dari Universitas Sebelas Maret (UNS), serta memperoleh gelar Doktor Ilmu Kesehatan Masyarakat dengan fokus ilmu gizi dari Universitas Hasanuddin (UNHAS). Beliau juga memperoleh penghargaan sebagai Alumni Terbaik Program Doktor Universitas Hasanuddin pada periode akademik 2018/2019. Saat ini, beliau aktif sebagai dosen tetap di Universitas Aufa Royhan Padangsidimpuan dan terus mengembangkan kontribusi akademik melalui penelitian, publikasi ilmiah, serta penulisan berbagai bahan ajar dan buku kesehatan.",
+          "Di tingkat nasional, beliau memiliki pengalaman sebagai tenaga ahli dan konsultan dalam berbagai program strategis kesehatan masyarakat, khususnya percepatan pencegahan dan penurunan stunting. Beliau pernah terlibat dalam Tim Percepatan Pencegahan Anak Kerdil (TP2AK) di Sekretariat Wakil Presiden Republik Indonesia, berkontribusi dalam evaluasi Strategi Nasional Percepatan Pencegahan Stunting periode 2019–2021, serta menjadi tenaga ahli dalam program percepatan penurunan stunting yang dikoordinasikan oleh BKKBN. Beliau juga dipercaya sebagai Pelatih Utama Riset Kesehatan Dasar (Riskesdas) 2018 oleh Badan Penelitian dan Pengembangan Kesehatan Kementerian Kesehatan Republik Indonesia.",
+          "Sebagai peneliti dan penulis, bidang keahlian beliau mencakup gizi masyarakat, gizi klinis, kesehatan ibu dan anak, serta intervensi gizi pada periode 1.000 Hari Pertama Kehidupan (HPK). Penelitiannya antara lain mencakup pendekatan longitudinal dalam pemantauan status gizi sejak masa prakonsepsi hingga kehamilan dan outcome kelahiran. Beliau juga aktif menghasilkan bahan ajar kedokteran, buku referensi, serta berbagai publikasi ilmiah yang mendukung pengembangan ilmu pengetahuan dan praktik kesehatan berbasis bukti.",
+          "Dengan latar belakang kedokteran, keilmuan gizi, pengalaman penelitian, serta keterlibatan dalam pengembangan kebijakan kesehatan nasional, beliau membawa perspektif multidisipliner dalam mendorong inovasi layanan kesehatan. Melalui perannya di Intramedika, beliau berkontribusi dalam memberikan arahan strategis terhadap pengembangan solusi kesehatan berbasis ilmu pengetahuan, penguatan kualitas layanan klinis, serta integrasi inovasi teknologi dan kecerdasan buatan guna mendukung pembangunan ekosistem kesehatan Indonesia yang lebih berkualitas, inklusif, dan berkelanjutan.",
+        ],
       },
       {
         photo: "/assets/tim/tommy-p-sibuea-framed.webp",
         name: "dr. Tommy P Sibuea, Sp. PD, FINASIM",
         role: "Strategic Healthcare Innovation Advisor – Intramedika Board of Healthcare Excellence",
         experience: ["Dokter Medis"],
+        hideExperienceHeading: true,
+        bio: [
+          "dr. Tommy P. Sibuea, Sp. PD, FINASIM merupakan seorang dokter spesialis penyakit dalam dengan pengalaman di bidang pelayanan medis, penanganan penyakit dewasa, serta pengembangan praktik kedokteran berbasis ilmu pengetahuan. Saat ini, beliau menjabat sebagai Penasihat Inovasi Strategis Layanan Kesehatan pada Dewan Keunggulan Kesehatan Intramedika, dengan peran dalam memberikan perspektif medis dan klinis untuk mendukung pengembangan inovasi serta peningkatan kualitas ekosistem layanan kesehatan.",
+          "Dalam perjalanan profesionalnya, beliau mengembangkan pengalaman di bidang kedokteran penyakit dalam melalui praktik pelayanan kesehatan dan keterlibatan dalam lingkungan akademik medis. Beliau tercatat memiliki afiliasi dengan Departemen Ilmu Penyakit Dalam, Fakultas Kedokteran Universitas Kristen Indonesia, serta menjalankan praktik pelayanan medis di sejumlah fasilitas kesehatan, termasuk Rumah Sakit Tebet dan Klinik Utama Hayandra. Pengalaman tersebut memberikan landasan dalam memahami kebutuhan pelayanan klinis, pendekatan diagnostik, serta pengelolaan pasien secara komprehensif.",
+          "Selain menjalankan praktik kedokteran, beliau juga terlibat dalam kegiatan penelitian dan publikasi ilmiah di bidang kesehatan. Salah satu kontribusinya adalah sebagai penulis dalam publikasi ilmiah mengenai Colonic Tuberculosis and Chronic Diarrhea, yang membahas aspek diagnosis dan penanganan tuberkulosis kolon. Beliau juga terlibat dalam penelitian mengenai kualitas hidup pasien kanker setelah terapi sel imun autologus, yang dipublikasikan dalam Journal of Health Science and Medical Research pada tahun 2026. Keterlibatan tersebut mencerminkan kontribusinya dalam pengembangan pengetahuan medis dan praktik kesehatan berbasis bukti.",
+          "Dengan latar belakang sebagai spesialis penyakit dalam, pengalaman pelayanan klinis, serta keterlibatan dalam penelitian medis, beliau membawa perspektif profesional dalam mendukung pengembangan inovasi layanan kesehatan. Melalui perannya di Intramedika, beliau berkontribusi dalam memberikan pertimbangan klinis dan masukan strategis terhadap pengembangan solusi kesehatan digital, integrasi kebutuhan medis dalam sistem informasi kesehatan, serta pemanfaatan teknologi untuk mendukung pelayanan kesehatan yang lebih berkualitas, aman, dan berorientasi pada kebutuhan pasien.",
+        ],
       },
       {
         photo: "/assets/tim/golda-naomi-framed.webp",
@@ -215,7 +231,9 @@ export default function Team({ team }: { team: TeamKey }) {
             <div className="overflow-y-auto px-8 py-7 space-y-5 text-[15px] text-slate-600 leading-relaxed text-justify">
               {active.experience.length > 0 && (
                 <div className="bg-slate-50 rounded-2xl px-5 py-4">
-                  <p className="text-xs font-extrabold tracking-widest text-[#1d2b6b] uppercase mb-3">Career Highlights</p>
+                  {!active.hideExperienceHeading && (
+                    <p className="text-xs font-extrabold tracking-widest text-[#1d2b6b] uppercase mb-3">Career Highlights</p>
+                  )}
                   <ul className="space-y-2">
                     {active.experience.map((x, i) => (
                       <li key={i} className="flex items-start gap-2.5">
