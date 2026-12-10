@@ -66,11 +66,10 @@ export const EN: Record<string, string> = {
     "INTRAMEDIKA is building Indonesia's next-generation digital health ecosystem by connecting healthcare facilities end to end. More than software, we deliver a reliable, interoperable foundation ready to support smarter, more efficient, and more affordable healthcare.",
   "Minta Demo": "Request a Demo",
   "Hubungi Tim Penjualan": "Contact Sales",
-  "01 Operasional Terintegrasi": "01 Integrated Operations",
-  "02 Layanan Berpusat pada Pasien": "02 Patient-Centered Services",
-  "03 Kecerdasan Siap AI": "03 AI-Ready Intelligence",
+  "Operasional Terintegrasi": "Integrated Operations",
+  "Layanan Berpusat pada Pasien": "Patient-Centered Services",
   "Kecerdasan Siap AI": "AI-Ready Intelligence",
-  "04 Fondasi Siap Cloud": "04 Cloud-Ready Foundation",
+  "Fondasi Siap Cloud": "Cloud-Ready Foundation",
   "Sistem operasional klinis, administratif, dan manajerial dalam satu platform yang terhubung.":
     "Clinical, administrative, and managerial operations in one connected platform.",
   "Platform digital yang menyederhanakan layanan pasien dan meningkatkan pengalaman berobat.":
@@ -317,7 +316,7 @@ export const EN: Record<string, string> = {
   "Mendukung riset klinis dan evaluasi luaran terapi": "Support clinical research and treatment outcome evaluation",
   "Data siap pakai untuk penelitian dan publikasi": "Research- and publication-ready data",
   "PORTOFOLIO PRODUK": "PRODUCT PORTFOLIO",
-  "Tiga lini produk yang saling terhubung": "Three interconnected product lines",
+  "Lini produk yang saling terhubung": "Interconnected product lines",
   "untuk berbagai model layanan kesehatan.": "for every model of healthcare delivery.",
   "INTRAMEDIKA menghadirkan solusi digital terintegrasi yang beradaptasi dengan cara pelayanan kesehatan diberikan — di rumah sakit, klinik, maupun perawatan personal.":
     "INTRAMEDIKA delivers integrated digital solutions that adapt to how care is delivered — in hospitals, clinics, and personal care.",

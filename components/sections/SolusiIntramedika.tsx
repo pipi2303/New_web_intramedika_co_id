@@ -75,7 +75,7 @@ export default function SolusiIntramedika() {
               }}
             />
             <h3 className="mt-4 text-xl xl:text-[1.4rem] font-extrabold text-navy leading-tight tracking-[-0.01em]">
-              {t("01 Operasional Terintegrasi")}
+              {t("Operasional Terintegrasi")}
             </h3>
             <p className="mt-4 text-lg leading-snug text-[#1e2a3a]">
               {t("Sistem operasional klinis, administratif, dan manajerial dalam satu platform yang terhubung.")}
@@ -94,7 +94,7 @@ export default function SolusiIntramedika() {
               }}
             />
             <h3 className="mt-4 text-xl xl:text-[1.4rem] font-extrabold text-navy leading-tight tracking-[-0.01em]">
-              {t("02 Layanan Berpusat pada Pasien")}
+              {t("Layanan Berpusat pada Pasien")}
             </h3>
             <p className="mt-4 text-lg leading-snug text-[#1e2a3a]">
               {t("Platform digital yang menyederhanakan layanan pasien dan meningkatkan pengalaman berobat.")}
@@ -113,7 +113,7 @@ export default function SolusiIntramedika() {
               }}
             />
             <h3 className="mt-4 text-xl xl:text-[1.4rem] font-extrabold text-navy leading-tight tracking-[-0.01em]">
-              {t("03 Kecerdasan Siap AI")}
+              {t("Kecerdasan Siap AI")}
             </h3>
             <p className="mt-4 text-lg leading-snug text-[#1e2a3a]">
               {t(
@@ -134,7 +134,7 @@ export default function SolusiIntramedika() {
               }}
             />
             <h3 className="mt-4 text-xl xl:text-[1.4rem] font-extrabold text-navy leading-tight tracking-[-0.01em]">
-              {t("04 Fondasi Siap Cloud")}
+              {t("Fondasi Siap Cloud")}
             </h3>
             <p className="mt-4 text-lg leading-snug text-[#1e2a3a]">
               {t("Dibangun dengan AI dan arsitektur cloud yang aman, mudah dikembangkan, dan siap mendukung ekspansi masa depan.")}

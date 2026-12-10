@@ -13,7 +13,7 @@ export default function PortofolioProduk() {
             {t("PORTOFOLIO PRODUK")}
           </span>
           <h2 className="mt-4 text-3xl md:text-[2.6rem] font-extrabold leading-tight">
-            <span className="text-navy">{t("Tiga lini produk yang saling terhubung")}</span>
+            <span className="text-navy">{t("Lini produk yang saling terhubung")}</span>
             <br />
             <span className="text-g9">{t("untuk berbagai model layanan kesehatan.")}</span>
           </h2>
