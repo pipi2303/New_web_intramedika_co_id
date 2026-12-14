@@ -3,7 +3,7 @@
 export default function WaButton() {
   return (
     <a
-      href="https://wa.me/6281110027662"
+      href="https://wa.me/6281110027662?text=Halo%20Intramedika!%20Saya%20tertarik%20untuk%20mengetahui%20lebih%20lanjut%20mengenai%20produk%20dan%20layanan%20Intramedika.%20Mohon%20bantuan%20informasinya.%20Terima%20kasih."
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat via WhatsApp"
