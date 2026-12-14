@@ -326,7 +326,7 @@ export default function PlatformDigital() {
               <div className="mx-5 mt-4 py-3 border-t border-slate-200 text-right">
                 <button
                   type="button"
-                  onClick={() => openModal("m-cohort")}
+                  onClick={() => openModal("m-ckg")}
                   aria-haspopup="dialog"
                   className="inline-flex items-center gap-2 text-sm font-bold text-navy hover:text-g6"
                 >
