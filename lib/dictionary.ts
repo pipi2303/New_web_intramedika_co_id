@@ -98,18 +98,25 @@ export const EN: Record<string, string> = {
   "Pemantauan Jarak Jauh": "Remote Monitoring",
   "Kesiapan Interoperabilitas untuk Ekosistem Layanan Kesehatan Indonesia":
     "Interoperability Readiness for Indonesia's Healthcare Ecosystem",
-  "Terhubung ke seluruh sistem nasional dan internasional yang dibutuhkan.":
-    "Connected to every required national and international system.",
-  "Integrasi Klaim & Rujukan Pasien Secara Digital": "Digital Integration Of Patient Claims & Referrals",
+  "Mendukung integrasi dengan platform kesehatan nasional, sistem klinis, dan standar interoperabilitas internasional.":
+    "Supporting integration with national health platforms, clinical systems, and international interoperability standards.",
+  "Integrasi verifikasi kepesertaan, administrasi penjaminan, rujukan, dan klaim pelayanan.":
+    "Integration of membership verification, benefit administration, referrals, and service claims.",
   "Pertukaran Data": "Data Exchange",
-  "Integrasi & Pertukaran Data Rekam Medis": "Integration & Exchange Of Medical Records",
+  "Integrasi dan pertukaran data rekam medis elektronik dengan platform kesehatan nasional.":
+    "Integration and exchange of electronic medical record data with the national health platform.",
   "Akses Pasien": "Patient Access",
-  "Integrasi Antrean & Layanan BPJS Melalui Aplikasi Mobile JKN": "Queue & BPJS Service Integration Via Mobile JKN App",
-  "Penyimpanan, Pengelolaan Dan Pengiriman Gambar Medis": "Storage, Management And Transmission Of Medical Images",
+  "Integrasi pendaftaran pelayanan, antrean online, dan sinkronisasi jadwal pelayanan.":
+    "Integration of service registration, online queuing, and service schedule synchronization.",
+  "Integrasi sistem penyimpanan, pengarsipan, dan akses citra medis digital.":
+    "Integration of storage, archiving, and access systems for digital medical imaging.",
   "Hasil Lab": "Lab Results",
-  "Integrasi Sistem Informasi Laboratorium & Distribusi Hasil Pemeriksaan": "Laboratory Information System Integration & Distribution Of Examination Results",
-  "Internasional Standart Untuk Penyimpanan, Pengelolaan Dan Pengiriman Gambar Medis": "International Standard For Storage, Management And Transmission Of Medical Images",
-  "Standart Internasional Untuk Pertukaran Data RME & Informasi Kesehatan": "International Standard For EHR Data Exchange & Health Information",
+  "Integrasi permintaan pemeriksaan dan pertukaran hasil pemeriksaan laboratorium.":
+    "Integration of examination requests and exchange of laboratory examination results.",
+  "Standar internasional untuk format, penyimpanan, dan pertukaran citra medis digital.":
+    "International standard for the format, storage, and exchange of digital medical images.",
+  "Standar internasional untuk pertukaran data kesehatan terstruktur antar sistem.":
+    "International standard for structured health data exchange between systems.",
   "Sinkronisasi real-time": "Real-time sync",
   "Enkripsi end-to-end": "End-to-end encryption",
   "SEMUA SISTEM TERHUBUNG": "ALL SYSTEMS CONNECTED",
