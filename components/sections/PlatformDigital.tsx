@@ -31,8 +31,7 @@ export default function PlatformDigital() {
             </p>
             <p className="mt-6 text-sm font-extrabold text-g6 mb-3">{t("UNTUK SIAPA:")}</p>
             <div className="flex flex-wrap gap-2">
-              <span className="text-sm px-4 py-1.5 rounded-full bg-green-100 text-navy">{t("RS (Rumah Sakit)")}</span>
-              <span className="text-sm px-4 py-1.5 rounded-full bg-green-100 text-navy">{t("RS Tipe A, B, C, D")}</span>
+<span className="text-sm px-4 py-1.5 rounded-full bg-green-100 text-navy">{t("RS Tipe A, B, C, D")}</span>
               <span className="text-sm px-4 py-1.5 rounded-full bg-green-100 text-navy">{t("Klinik Pratama & Utama")}</span>
               <span className="text-sm px-4 py-1.5 rounded-full bg-green-100 text-navy">{t("Klinik Spesialis")}</span>
               <span className="text-sm px-4 py-1.5 rounded-full bg-green-100 text-navy">{t("Lab Diagnostik")}</span>
