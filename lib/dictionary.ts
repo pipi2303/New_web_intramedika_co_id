@@ -18,8 +18,8 @@ export const EN: Record<string, string> = {
   "beranda|Masa Depan": "Indonesia's",
   "beranda|Kesehatan": "Healthcare",
   "beranda|Indonesia": "Future",
-  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, karya anak bangsa, standard global, memenuhi regulasi lokal.":
-    "An integrated digital health ecosystem platform — connecting hospitals, clinics, Puskesmas, Posyandu, doctors, and patients through one intelligent platform. Local design, built by Indonesians, global standards, compliant with local regulations.",
+  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, dokter, dan pasien melalui satu platform cerdas. Desain lokal, karya anak bangsa, standard global, memenuhi regulasi lokal.":
+    "An integrated digital health ecosystem platform — connecting hospitals, clinics, doctors, and patients through one intelligent platform. Local design, built by Indonesians, global standards, compliant with local regulations.",
   "Jadwalkan Demo": "Schedule a Demo",
   "Jadwalkan Demo →": "Schedule a Demo →",
   "Terintegrasi Penuh": "Fully Integrated",
@@ -735,8 +735,8 @@ export const EN: Record<string, string> = {
   "Siap membawa pelayanan kesehatan ke level berikutnya?": "Ready to take your healthcare services to the next level?",
   "Jadwalkan demo gratis dan lihat bagaimana Intramedika menghubungkan seluruh layanan kesehatan Anda.":
     "Schedule a free demo and see how Intramedika connects all of your healthcare services.",
-  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, Puskesmas, Posyandu, dokter, dan pasien melalui satu platform cerdas.":
-    "An integrated digital health ecosystem platform — connecting hospitals, clinics, Puskesmas, Posyandu, doctors, and patients through one intelligent platform.",
+  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, dokter, dan pasien melalui satu platform cerdas.":
+    "An integrated digital health ecosystem platform — connecting hospitals, clinics, doctors, and patients through one intelligent platform.",
   PRODUK: "PRODUCTS",
   SOLUSI: "SOLUTIONS",
   PERUSAHAAN: "COMPANY",

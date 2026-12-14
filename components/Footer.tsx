@@ -56,7 +56,7 @@ export default function Footer() {
             <p className="mt-3 text-lg font-bold italic text-[#6ef2b7]">{t('"Innovating Health."')}</p>
             <p className="mt-3 text-[15px] leading-relaxed max-w-sm">
               {t(
-                "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, Puskesmas, Posyandu, dokter, dan pasien melalui satu platform cerdas.",
+                "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, dokter, dan pasien melalui satu platform cerdas.",
               )}
             </p>
             <ul className="mt-6 space-y-2.5 text-[15px]">
@@ -100,16 +100,6 @@ export default function Footer() {
               <li>
                 <button type="button" onClick={() => openModal("m-intradoc")} className="fl">
                   {t("IntraDoc")}
-                </button>
-              </li>
-              <li>
-                <button type="button" onClick={() => openModal("m-puskesmas")} className="fl">
-                  {t("IntraPuskesmas")}
-                </button>
-              </li>
-              <li>
-                <button type="button" onClick={() => openModal("m-posyandu")} className="fl">
-                  {t("Posyandu AI")}
                 </button>
               </li>
               <li>

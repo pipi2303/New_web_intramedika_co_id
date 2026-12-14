@@ -6,6 +6,7 @@ import { ModalProvider } from "@/components/ModalProvider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Modals from "@/components/modals";
+import WaButton from "@/components/WaButton";
 import { SITE_URL } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -73,6 +74,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {children}
             <Footer />
             <Modals />
+            <WaButton />
           </ModalProvider>
         </LangProvider>
       </body>

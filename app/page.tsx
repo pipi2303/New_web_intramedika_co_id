@@ -22,9 +22,9 @@ export default function HomePage() {
       <SolusiIntramedika />
       <Interoperabilitas />
       <Ekosistem />
-      <ArsitekturSolusi />
+      {/* <ArsitekturSolusi /> */}
       <JaringanLayanan />
-      <SolusiPemerintah />
+      {/* <SolusiPemerintah /> */}
       <PlatformDigital />
       <PortofolioProduk />
       {/* <PengalamanPasien /> */}

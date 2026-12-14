@@ -46,16 +46,8 @@ export default function Ekosistem() {
           </div>
           <div className="hidden lg:block relative h-12">
             <span className="absolute left-1/2 top-0 h-1/2 w-0.5 -translate-x-1/2 bg-[#16a316]" />
-            <span className="absolute top-1/2 left-[6.25%] right-[6.25%] h-0.5 bg-[#16a316] rounded" />
-            <div className="absolute inset-x-0 top-1/2 bottom-0 grid grid-cols-8">
-              <div className="relative">
-                <span className="absolute left-1/2 top-0 bottom-1.5 w-0.5 -translate-x-1/2 bg-[#16a316]" />
-                <span className="absolute left-1/2 bottom-0 w-3 h-3 -translate-x-1/2 translate-y-1/2 rounded-full bg-[#16a316]" />
-              </div>
-              <div className="relative">
-                <span className="absolute left-1/2 top-0 bottom-1.5 w-0.5 -translate-x-1/2 bg-[#16a316]" />
-                <span className="absolute left-1/2 bottom-0 w-3 h-3 -translate-x-1/2 translate-y-1/2 rounded-full bg-[#16a316]" />
-              </div>
+            <span className="absolute top-1/2 left-[8.33%] right-[8.33%] h-0.5 bg-[#16a316] rounded" />
+            <div className="absolute inset-x-0 top-1/2 bottom-0 grid grid-cols-6">
               <div className="relative">
                 <span className="absolute left-1/2 top-0 bottom-1.5 w-0.5 -translate-x-1/2 bg-[#16a316]" />
                 <span className="absolute left-1/2 bottom-0 w-3 h-3 -translate-x-1/2 translate-y-1/2 rounded-full bg-[#16a316]" />
@@ -82,12 +74,12 @@ export default function Ekosistem() {
               </div>
             </div>
           </div>
-          <div className="mt-6 lg:mt-1 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-3 lg:gap-2.5">
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
+          <div className="mt-6 lg:mt-1 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 lg:gap-3">
+            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl transition">
+              <div className="px-3 pt-4">
                 <span
                   aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
+                  className="block w-full max-w-[160px] mx-auto"
                   style={{
                     aspectRatio: "136/88",
                     background: "url('/assets/ekosistem.webp') no-repeat",
@@ -97,12 +89,12 @@ export default function Ekosistem() {
                   }}
                 />
               </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
+              <h3 className="mt-2 text-center text-lg xl:text-[1.25rem] font-extrabold text-navy leading-tight">
                 {t("Sistem", "s5")}
                 <br />
                 {t("Rumah Sakit", "s5")}
               </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
+              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-3 py-3 space-y-2 text-[13px] leading-snug text-navy">
                 <li className="flex gap-1">
                   <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
                   <span>{t("HIMS & EMR")}</span>
@@ -117,11 +109,11 @@ export default function Ekosistem() {
                 </li>
               </ul>
             </div>
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
+            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl transition">
+              <div className="px-3 pt-4">
                 <span
                   aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
+                  className="block w-full max-w-[160px] mx-auto"
                   style={{
                     aspectRatio: "136/88",
                     background: "url('/assets/ekosistem.webp') no-repeat",
@@ -131,12 +123,12 @@ export default function Ekosistem() {
                   }}
                 />
               </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
+              <h3 className="mt-2 text-center text-lg xl:text-[1.25rem] font-extrabold text-navy leading-tight">
                 {t("Sistem", "s5")}
                 <br />
                 {t("Klinik", "s5")}
               </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
+              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-3 py-3 space-y-2 text-[13px] leading-snug text-navy">
                 <li className="flex gap-1">
                   <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
                   <span>{t("Manajemen Rawat Jalan")}</span>
@@ -151,79 +143,11 @@ export default function Ekosistem() {
                 </li>
               </ul>
             </div>
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
+            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl transition">
+              <div className="px-3 pt-4">
                 <span
                   aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
-                  style={{
-                    aspectRatio: "136/88",
-                    background: "url('/assets/ekosistem.webp') no-repeat",
-                    backgroundSize: "1218.38% auto",
-                    backgroundPosition: "31.56% 59.47%",
-                    mixBlendMode: "multiply",
-                  }}
-                />
-              </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
-                {t("Sistem", "s5")}
-                <br />
-                {t("Puskesmas", "s5")}
-              </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
-                <li className="flex gap-1">
-                  <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
-                  <span>{t("Manajemen Layanan Kesehatan Masyarakat")}</span>
-                </li>
-                <li className="flex gap-1">
-                  <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
-                  <span>{t("Pelaporan & Surveilans")}</span>
-                </li>
-                <li className="flex gap-1">
-                  <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
-                  <span>{t("Integrasi Program")}</span>
-                </li>
-              </ul>
-            </div>
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
-                <span
-                  aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
-                  style={{
-                    aspectRatio: "136/88",
-                    background: "url('/assets/ekosistem.webp') no-repeat",
-                    backgroundSize: "1218.38% auto",
-                    backgroundPosition: "44.05% 59.47%",
-                    mixBlendMode: "multiply",
-                  }}
-                />
-              </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
-                {t("Sistem", "s5")}
-                <br />
-                {t("Posyandu", "s5")}
-              </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
-                <li className="flex gap-1">
-                  <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
-                  <span>{t("Pendataan Ibu & Anak")}</span>
-                </li>
-                <li className="flex gap-1">
-                  <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
-                  <span>{t("Pemantauan Tumbuh Kembang")}</span>
-                </li>
-                <li className="flex gap-1">
-                  <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
-                  <span>{t("Edukasi & Imunisasi")}</span>
-                </li>
-              </ul>
-            </div>
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
-                <span
-                  aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
+                  className="block w-full max-w-[160px] mx-auto"
                   style={{
                     aspectRatio: "136/88",
                     background: "url('/assets/ekosistem.webp') no-repeat",
@@ -233,12 +157,12 @@ export default function Ekosistem() {
                   }}
                 />
               </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
+              <h3 className="mt-2 text-center text-lg xl:text-[1.25rem] font-extrabold text-navy leading-tight">
                 {t("Aplikasi", "s5")}
                 <br />
                 {t("Dokter", "s5")}
               </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
+              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-3 py-3 space-y-2 text-[13px] leading-snug text-navy">
                 <li className="flex gap-1">
                   <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
                   <span>{t("Manajemen Pasien")}</span>
@@ -253,11 +177,11 @@ export default function Ekosistem() {
                 </li>
               </ul>
             </div>
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
+            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl transition">
+              <div className="px-3 pt-4">
                 <span
                   aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
+                  className="block w-full max-w-[160px] mx-auto"
                   style={{
                     aspectRatio: "136/88",
                     background: "url('/assets/ekosistem.webp') no-repeat",
@@ -267,12 +191,12 @@ export default function Ekosistem() {
                   }}
                 />
               </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
+              <h3 className="mt-2 text-center text-lg xl:text-[1.25rem] font-extrabold text-navy leading-tight">
                 {t("Layanan", "s5")}
                 <br />
                 {t("Pasien", "s5")}
               </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
+              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-3 py-3 space-y-2 text-[13px] leading-snug text-navy">
                 <li className="flex gap-1">
                   <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
                   <span>{t("Portal Pasien")}</span>
@@ -287,11 +211,11 @@ export default function Ekosistem() {
                 </li>
               </ul>
             </div>
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
+            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl transition">
+              <div className="px-3 pt-4">
                 <span
                   aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
+                  className="block w-full max-w-[160px] mx-auto"
                   style={{
                     aspectRatio: "136/88",
                     background: "url('/assets/ekosistem.webp') no-repeat",
@@ -301,12 +225,12 @@ export default function Ekosistem() {
                   }}
                 />
               </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
+              <h3 className="mt-2 text-center text-lg xl:text-[1.25rem] font-extrabold text-navy leading-tight">
                 {t("Kesiapan", "s5")}
                 <br />
                 {t("Integrasi", "s5")}
               </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
+              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-3 py-3 space-y-2 text-[13px] leading-snug text-navy">
                 <li className="flex gap-1">
                   <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
                   <span>{t("Standar HL7 / FHIR")}</span>
@@ -321,11 +245,11 @@ export default function Ekosistem() {
                 </li>
               </ul>
             </div>
-            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-lg transition">
-              <div className="px-2 pt-3">
+            <div className="rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-mint/60 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl transition">
+              <div className="px-3 pt-4">
                 <span
                   aria-hidden="true"
-                  className="block w-full max-w-[140px] mx-auto"
+                  className="block w-full max-w-[160px] mx-auto"
                   style={{
                     aspectRatio: "136/88",
                     background: "url('/assets/ekosistem.webp') no-repeat",
@@ -335,12 +259,12 @@ export default function Ekosistem() {
                   }}
                 />
               </div>
-              <h3 className="mt-1 text-center text-lg xl:text-[1.2rem] font-extrabold text-navy leading-tight">
+              <h3 className="mt-2 text-center text-lg xl:text-[1.25rem] font-extrabold text-navy leading-tight">
                 {t("AI / Data")}
                 <br />
                 {t("& Cloud")}
               </h3>
-              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-2 py-3 space-y-2 text-[12px] leading-snug text-navy">
+              <ul className="mt-3 flex-1 bg-mint/70 rounded-t-xl px-3 py-3 space-y-2 text-[13px] leading-snug text-navy">
                 <li className="flex gap-1">
                   <Icon name="check" className="w-3.5 h-3.5 mt-px shrink-0 text-[#16a316] stroke-[3]" />
                   <span>{t("AI & Analitik")}</span>
