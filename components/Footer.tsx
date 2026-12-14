@@ -94,7 +94,7 @@ export default function Footer() {
               </li>
               <li>
                 <button type="button" onClick={() => openModal("m-intraclinic")} className="fl">
-                  {t("IntraClinic")}
+                  {t("IntraClinic Dental")}
                 </button>
               </li>
               <li>

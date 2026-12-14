@@ -195,28 +195,6 @@ export default function HospitalModal() {
                 "adalah solusi kelas enterprise yang mengintegrasikan seluruh proses klinis, operasional, dan administrasi rumah sakit dalam satu platform cerdas berbasis Oracle Cloud. Dirancang memenuhi standar nasional SATUSEHAT, BPJS Kesehatan, dan HL7 FHIR R4.",
               )}
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a
-                href="#kontak"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-white bg-gradient-to-r from-[#0b5d2e] to-[#16a316] shadow-md hover:shadow-lg transition"
-                onClick={(e) => {
-                  e.preventDefault();
-                  openContact("IntraHospital");
-                }}
-              >
-                {t("Minta Demo")} <Icon name="arrow-right" className="w-4 h-4" />
-              </a>
-              <a
-                href="#kontak"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-[#0b5d2e] border-2 border-[#16a316] hover:bg-mint transition"
-                onClick={(e) => {
-                  e.preventDefault();
-                  openContact("IntraHospital");
-                }}
-              >
-                {t("Hubungi Tim Penjualan")}
-              </a>
-            </div>
           </div>
           <div role="img" aria-label={t("Dashboard IntraHospital di laptop")}>
             <LaptopDashboard />

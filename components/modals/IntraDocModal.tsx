@@ -77,24 +77,6 @@ export default function IntraDocModal() {
                 </li>
               </ul>
             </div>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a
-                href="#"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-white bg-gradient-to-r from-[#0b5d2e] to-[#16a316] shadow-md hover:shadow-lg transition"
-              >
-                {t("Pelajari IntraDoc")} <Icon name="arrow-right" className="w-4 h-4" />
-              </a>
-              <a
-                href="#kontak"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-[#0b5d2e] border-2 border-[#16a316] hover:bg-mint transition"
-                onClick={(e) => {
-                  e.preventDefault();
-                  openContact("IntraDoc");
-                }}
-              >
-                {t("Minta Demo")} <Icon name="arrow-right" className="w-4 h-4" />
-              </a>
-            </div>
           </div>
           <div className="rounded-3xl overflow-hidden" role="img" aria-label={t("Dokter dan pasien melihat aplikasi IntraDoc di tablet")}>
             <span

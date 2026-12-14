@@ -12,8 +12,7 @@ const MENU = [
   { key: "beranda", href: "/", label: "Beranda", sections: ["beranda", "s2"] },
   { key: "solusi", href: "/#s3", label: "Solusi", sections: ["s3", "s4"] },
   { key: "ekosistem", href: "/#s5", label: "Ekosistem", sections: ["s5"] },
-  { key: "ai", href: "/#s6", label: "AI Kesehatan", sections: ["s6"] },
-  { key: "produk", href: "/#s10", label: "Produk", sections: ["s7", "s8", "s9", "s10", "s11", "s12"] },
+  { key: "produk", href: "/#s10", label: "Produk", sections: ["s7", "s9", "s10", "s12"] },
   { key: "tentang", href: "/#tentang", label: "Tentang Kami", sections: ["tentang", "s13"] },
   { key: "faq", href: "/#faq", label: "F.A.Q", sections: ["faq"] },
 ] as const;
@@ -176,7 +175,7 @@ export default function Navbar() {
                   </svg>
                 </Link>
                 <div className="ddmenu">
-                  <a href="https://www.intraclinic.co.id" className="ddi" target="_blank" rel="noopener noreferrer">IntraClinic</a>
+                  <a href="https://www.intraclinic.co.id" className="ddi" target="_blank" rel="noopener noreferrer">IntraClinic Dental</a>
                   <a href="https://www.intradoc.co.id" className="ddi" target="_blank" rel="noopener noreferrer">IntraDoc</a>
                 </div>
               </div>

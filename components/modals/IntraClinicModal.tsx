@@ -74,28 +74,6 @@ export default function IntraClinicModal() {
                 </li>
               </ul>
             </div>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a
-                href="#kontak"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-white bg-gradient-to-r from-[#0b5d2e] to-[#16a316] shadow-md hover:shadow-lg transition"
-                onClick={(e) => {
-                  e.preventDefault();
-                  openContact("IntraClinic");
-                }}
-              >
-                {t("Minta Demo")} <Icon name="arrow-right" className="w-4 h-4" />
-              </a>
-              <a
-                href="#kontak"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-[#0b5d2e] border-2 border-[#16a316] hover:bg-mint transition"
-                onClick={(e) => {
-                  e.preventDefault();
-                  openContact("IntraClinic");
-                }}
-              >
-                {t("Hubungi Tim Penjualan")}
-              </a>
-            </div>
           </div>
           <div role="img" aria-label={t("Dashboard IntraClinic di laptop")}>
             <span

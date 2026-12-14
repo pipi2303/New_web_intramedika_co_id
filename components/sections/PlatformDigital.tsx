@@ -266,9 +266,9 @@ export default function PlatformDigital() {
                     <Icon name="users" className="w-7 h-7" />
                   </div>
                   <h3 className="font-extrabold text-navy text-lg leading-tight">
-                    {t("Analitik Kohort &")}
+                    {t("CKG Smart Care")}
                     <br />
-                    {t("Riset Klinis AI")}
+                    {t("Platform")}
                   </h3>
                 </div>
                 <div
@@ -296,31 +296,31 @@ export default function PlatformDigital() {
                   <span className="w-5 h-5 rounded-full bg-g6 text-white grid place-items-center shrink-0 mt-px">
                     <Icon name="check" className="w-3 h-3" />
                   </span>
-                  <span>{t("Membangun dan mengelola kohort pasien berbasis klinis")}</span>
+                  <span>{t("Digitalisasi alur pelayanan Cek Kesehatan Gratis (CKG)")}</span>
                 </li>
                 <li className="flex gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-g6 text-white grid place-items-center shrink-0 mt-px">
                     <Icon name="check" className="w-3 h-3" />
                   </span>
-                  <span>{t("Seleksi & pengelompokan data sesuai kriteria penelitian")}</span>
+                  <span>{t("Manajemen peserta, skrining, dan hasil pemeriksaan kesehatan")}</span>
                 </li>
                 <li className="flex gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-g6 text-white grid place-items-center shrink-0 mt-px">
                     <Icon name="check" className="w-3 h-3" />
                   </span>
-                  <span>{t("Analisis karakteristik, tren populasi, dan perjalanan klinis")}</span>
+                  <span>{t("Deteksi dini risiko kesehatan dan rekomendasi tindak lanjut")}</span>
                 </li>
                 <li className="flex gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-g6 text-white grid place-items-center shrink-0 mt-px">
                     <Icon name="check" className="w-3 h-3" />
                   </span>
-                  <span>{t("Mendukung riset klinis dan evaluasi luaran terapi")}</span>
+                  <span>{t("Integrasi data dengan ekosistem kesehatan nasional")}</span>
                 </li>
                 <li className="flex gap-2.5">
                   <span className="w-5 h-5 rounded-full bg-g6 text-white grid place-items-center shrink-0 mt-px">
                     <Icon name="check" className="w-3 h-3" />
                   </span>
-                  <span>{t("Data siap pakai untuk penelitian dan publikasi")}</span>
+                  <span>{t("Dashboard monitoring, analitik populasi, dan pelaporan real-time")}</span>
                 </li>
               </ul>
               <div className="mx-5 mt-4 py-3 border-t border-slate-200 text-right">
