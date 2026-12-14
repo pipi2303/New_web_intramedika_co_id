@@ -319,53 +319,53 @@ export default function Interoperabilitas() {
         <p className="mt-3 text-center text-lg text-white/90">
           {t("Mendukung integrasi dengan platform kesehatan nasional, sistem klinis, dan standar interoperabilitas internasional.")}
         </p>
-        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div className="rounded-2xl border-2 border-white/80 px-4 py-4 flex items-start gap-3 hover:bg-white/10 transition">
-            <Icon name="settings" className="w-7 h-7 shrink-0 mt-0.5" />
-            <div>
+        <div className="mt-8 flex flex-wrap justify-center gap-4 [&>*]:w-[calc(50%-0.5rem)] md:[&>*]:w-[calc(33.33%-0.67rem)] lg:[&>*]:w-[calc(25%-0.75rem)]">
+          <div className="rounded-2xl border-2 border-white/80 px-3.5 py-4 flex items-start gap-2.5 hover:bg-white/10 transition">
+            <Icon name="settings" className="w-7 h-7 shrink-0" />
+            <div className="leading-tight">
               <b className="block text-base xl:text-[1.05rem] font-extrabold">{t("BPJS Kesehatan")}</b>
               <span className="block mt-1.5 text-sm text-white/90">{t("Integrasi verifikasi kepesertaan, administrasi penjaminan, rujukan, dan klaim pelayanan.")}</span>
             </div>
           </div>
-          <div className="rounded-2xl border-2 border-white/80 px-4 py-4 flex items-start gap-3 hover:bg-white/10 transition">
-            <Icon name="refresh-cw" className="w-7 h-7 shrink-0 mt-0.5" />
-            <div>
+          <div className="rounded-2xl border-2 border-white/80 px-3.5 py-4 flex items-start gap-2.5 hover:bg-white/10 transition">
+            <Icon name="refresh-cw" className="w-7 h-7 shrink-0" />
+            <div className="leading-tight">
               <b className="block text-base xl:text-[1.05rem] font-extrabold">{t("SATUSEHAT")}</b>
               <span className="block mt-1.5 text-sm text-white/90">{t("Integrasi dan pertukaran data rekam medis elektronik dengan platform kesehatan nasional.")}</span>
             </div>
           </div>
-          <div className="rounded-2xl border-2 border-white/80 px-4 py-4 flex items-start gap-3 hover:bg-white/10 transition">
-            <Icon name="smartphone" className="w-7 h-7 shrink-0 mt-0.5" />
-            <div>
+          <div className="rounded-2xl border-2 border-white/80 px-3.5 py-4 flex items-start gap-2.5 hover:bg-white/10 transition">
+            <Icon name="smartphone" className="w-7 h-7 shrink-0" />
+            <div className="leading-tight">
               <b className="block text-base xl:text-[1.05rem] font-extrabold">{t("Mobile JKN")}</b>
               <span className="block mt-1.5 text-sm text-white/90">{t("Integrasi pendaftaran pelayanan, antrean online, dan sinkronisasi jadwal pelayanan.")}</span>
             </div>
           </div>
-          <div className="rounded-2xl border-2 border-white/80 px-4 py-4 flex items-start gap-3 hover:bg-white/10 transition">
-            <Icon name="image" className="w-7 h-7 shrink-0 mt-0.5" />
-            <div>
+          <div className="rounded-2xl border-2 border-white/80 px-3.5 py-4 flex items-start gap-2.5 hover:bg-white/10 transition">
+            <Icon name="image" className="w-7 h-7 shrink-0" />
+            <div className="leading-tight">
               <b className="block text-base xl:text-[1.05rem] font-extrabold">{t("PACS")}</b>
               <span className="block mt-1.5 text-sm text-white/90">{t("Integrasi sistem penyimpanan, pengarsipan, dan akses citra medis digital.")}</span>
             </div>
           </div>
-          <div className="rounded-2xl border-2 border-white/80 px-4 py-4 flex items-start gap-3 hover:bg-white/10 transition">
-            <Icon name="flask-conical" className="w-7 h-7 shrink-0 mt-0.5" />
-            <div>
+          <div className="rounded-2xl border-2 border-white/80 px-3.5 py-4 flex items-start gap-2.5 hover:bg-white/10 transition">
+            <Icon name="flask-conical" className="w-7 h-7 shrink-0" />
+            <div className="leading-tight">
               <b className="block text-base xl:text-[1.05rem] font-extrabold">{t("LIS")}</b>
               <span className="block mt-1.5 text-sm text-white/90">{t("Integrasi permintaan pemeriksaan dan pertukaran hasil pemeriksaan laboratorium.")}</span>
             </div>
           </div>
-          <div className="rounded-2xl border-2 border-white/80 px-4 py-4 flex items-start gap-3 hover:bg-white/10 transition">
-            <Icon name="scan-line" className="w-7 h-7 shrink-0 mt-0.5" />
-            <div>
+          <div className="rounded-2xl border-2 border-white/80 px-3.5 py-4 flex items-start gap-2.5 hover:bg-white/10 transition">
+            <Icon name="scan-line" className="w-7 h-7 shrink-0" />
+            <div className="leading-tight">
               <b className="block text-base xl:text-[1.05rem] font-extrabold">{t("DICOM")}</b>
               <span className="block mt-1.5 text-sm text-white/90">{t("Standar internasional untuk format, penyimpanan, dan pertukaran citra medis digital.")}</span>
             </div>
           </div>
-          <div className="sm:col-span-2 rounded-2xl border-2 border-white/80 px-4 py-4 flex items-start gap-3 hover:bg-white/10 transition">
+          <div className="rounded-2xl border-2 border-white/80 px-3.5 py-4 flex items-start gap-2.5 hover:bg-white/10 transition">
             <span
               aria-hidden="true"
-              className="block h-7 shrink-0 mt-0.5"
+              className="block h-7 shrink-0"
               style={{
                 aspectRatio: "54/50",
                 background: "url('/assets/interoperabilitas.webp') no-repeat",
@@ -373,7 +373,7 @@ export default function Interoperabilitas() {
                 backgroundPosition: "85.04% 79.41%",
               }}
             />
-            <div>
+            <div className="leading-tight">
               <b className="block text-base xl:text-[1.05rem] font-extrabold">{t("HL7 FHIR R4")}</b>
               <span className="block mt-1.5 text-sm text-white/90">{t("Standar internasional untuk pertukaran data kesehatan terstruktur antar sistem.")}</span>
             </div>
