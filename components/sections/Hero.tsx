@@ -34,7 +34,7 @@ export default function Hero() {
         </h1>
         <p className="mt-5 lg:mt-[1.55vw] max-w-xl lg:max-w-[41vw] text-lg lg:text-[1.36vw] lg:leading-[2.07vw] text-[#163a26]">
           {t(
-            "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, karya anak bangsa, standard global, memenuhi regulasi lokal.",
+            "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, dokter, dan pasien melalui satu platform cerdas. Desain lokal, karya anak bangsa, standard global, memenuhi regulasi lokal.",
           )}
         </p>{" "}
         {/* <a
