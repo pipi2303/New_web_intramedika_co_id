@@ -34,26 +34,9 @@
   background: #0f2037a8;
   backdrop-filter: blur(5px);
 }
-.dialog :focus-visible {
+.layout :focus-visible {
   outline: 3px solid #0284c7;
   outline-offset: 2px;
-}
-.close {
-  position: absolute;
-  right: 7px;
-  top: 6px;
-  border-radius: 50%;
-  width: 46px;
-  height: 46px;
-  border: 3px solid #82e5a4;
-  background: #f1fff6;
-  color: #078337;
-  display: grid;
-  place-items: center;
-  z-index: 5;
-}
-.close:hover {
-  background: #ccf7dc;
 }
 .layout {
   display: grid;
@@ -185,45 +168,10 @@
   font-weight: 800;
   letter-spacing: -0.03em;
 }
-.dashboard header label {
-  margin-left: auto;
-  display: flex;
-  align-items: center;
-  position: relative;
-  background: #ffffff24;
-  border: 1px solid #ffffff4d;
-  border-radius: 8px;
-  font-size: 13px;
-}
-.dashboard header label svg {
-  position: absolute;
-  left: 10px;
-  pointer-events: none;
-}
-.dashboard header label svg:last-child {
-  left: auto;
-  right: 10px;
-}
-.dashboard header select {
-  appearance: none;
-  cursor: pointer;
-  background: transparent;
-  padding: 8px 34px 8px 40px;
-  width: 100%;
-  font-weight: 700;
-}
 .dashboard option {
   color: #102536;
   background: white;
 }
-.dates {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: end;
-  margin-bottom: 10px;
-}
-.dates input,
 .map select {
   border: var(--border);
   border-radius: 6px;
@@ -643,7 +591,7 @@
     padding: 14px;
   }
 }
-@media (min-width: 1024px) and (max-width: 1220px) {
+@media (min-width: 1024px) and (max-width: 1220px) and (min-height: 1071px) {
   .story {
     align-self: start;
   }
@@ -735,13 +683,6 @@
   .dashboard header > svg {
     width: 40px;
     height: 40px;
-  }
-  .dashboard header label {
-    width: 100%;
-  }
-  .dashboard header select,
-  .dates input {
-    min-height: 44px;
   }
   .summary,
   .features {
@@ -852,45 +793,108 @@
     font-size: 12px;
   }
 }
-@media (min-width: 1221px) and (max-height: 1000px) {
+@media (min-width: 1024px) and (max-height: 1070px) {
   .layout {
-    padding-top: 34px;
-    padding-bottom: 14px;
-  }
-  .photo {
-    margin-bottom: -14px;
+    padding-block: 28px 14px;
+    line-height: 1.32;
   }
   .story {
-    gap: 12px;
+    gap: 10px;
+    font-size: clamp(13px, 1.6dvh, 15px);
+  }
+  .story h3 {
+    font-size: clamp(23px, 3.15dvh, 31px);
+    margin: 3px 0;
   }
   .story ul {
-    gap: 7px;
+    gap: 6px;
+    padding-top: 10px;
+  }
+  .photo {
+    flex: 1 0 145px;
+    margin-bottom: -14px;
+  }
+  .photo img {
+    position: absolute;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 46%;
+  }
+  .dashboard {
+    --gap: 7px;
+    padding-bottom: 7px;
   }
   .dashboard header {
-    margin-bottom: 10px;
-    padding-block: 9px;
+    margin-bottom: 9px;
+    padding-block: 7px;
   }
-  .analytics article {
-    padding-block: 9px;
-    gap: 7px;
+  .dashboard header > svg {
+    height: 40px;
   }
   .summary {
-    margin-bottom: 9px;
+    margin-bottom: 8px;
   }
   .summary article {
-    min-height: 92px;
+    min-height: 0;
+    padding-block: 7px;
+    gap: 2px 5px;
   }
-  .banner {
-    margin-top: 13px;
-    padding: 8px;
+  .analytics article {
+    padding-block: 7px;
+    gap: 5px;
   }
-  .banner > div {
-    padding: 6px 8px;
+  .plot,
+  .screen,
+  .bars {
+    min-height: 0;
+  }
+  .plot svg {
+    max-height: 17dvh;
+  }
+  .map {
+    min-height: 0;
+  }
+  .map svg {
+    max-height: 13dvh;
+  }
+  .bars {
+    gap: 3px;
+  }
+  .bars svg {
+    height: 25px;
+  }
+  .analytics td,
+  .analytics th {
+    padding-block: 3px;
   }
   .dashboard > h4 {
-    margin-top: 9px;
+    margin-block: 8px 6px;
   }
   .features button {
-    padding-block: 8px;
+    padding-block: 6px;
+    gap: 4px;
+  }
+  .features svg {
+    height: 27px;
+  }
+  .banner {
+    margin-top: 10px;
+    padding: 7px;
+  }
+  .banner > div {
+    padding: 5px 8px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1220px), (min-width: 1221px) and (max-height: 820px) {
+  .layout {
+    zoom: var(--fit);
+    max-height: calc(94dvh / var(--fit));
+    --fit: 0.9;
+  }
+}
+@media (min-width: 1024px) and (max-height: 754px), (min-width: 1024px) and (max-width: 1130px) {
+  .layout {
+    --fit: 0.82;
   }
 }

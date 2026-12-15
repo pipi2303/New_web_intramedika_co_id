@@ -326,7 +326,6 @@ export const EN: Record<string, string> = {
   "Dokter berkonsultasi dengan peserta CKG": "Doctor consulting a CKG participant",
   "Total Peserta": "Total Participants",
   "vs bulan lalu": "vs last month",
-  "vs periode lalu": "vs previous period",
   "Pemeriksaan Selesai": "Completed Exams",
   "dari peserta": "of participants",
   "Cakupan Program": "Program Coverage",
@@ -339,9 +338,6 @@ export const EN: Record<string, string> = {
   "Kesiapan Integrasi dengan Ekosistem Kesehatan Nasional": "Readiness for National Health Ecosystem Integration",
   "Dashboard Program": "Program Dashboard",
   "Data Ilustratif": "Illustrative Data",
-  "Periode laporan": "Reporting period",
-  "Sampai": "To",
-  "Dari": "From",
   "Pemeriksaan": "Exams",
   "Pilih provinsi": "Select province",
   "peserta": "participants",
@@ -376,12 +372,6 @@ export const EN: Record<string, string> = {
   "Pertukaran data kesehatan.": "Health data exchange.",
   "Verifikasi kepesertaan dan rujukan.": "Eligibility and referral verification.",
   "Layanan dan informasi peserta.": "Member services and information.",
-  "Hari Ini": "Today",
-  "7 Hari Terakhir": "Last 7 Days",
-  "Bulan Ini": "This Month",
-  "3 Bulan Terakhir": "Last 3 Months",
-  "Tahun Ini": "This Year",
-  "Rentang Kustom": "Custom Range",
   "Tanpa risiko terdeteksi": "No risk detected",
   "Perlu pemantauan": "Monitoring needed",
   "Prioritas tindak lanjut": "Priority follow-up",
@@ -717,13 +707,8 @@ export const EN: Record<string, string> = {
   "HL7 FHIR R4 — portabilitas data penuh": "HL7 FHIR R4 — full data portability",
   "Siap SATUSEHAT — rekam medis terverifikasi": "SATUSEHAT-ready — verified medical records",
   "Pelajari IntraDoc": "Explore IntraDoc",
-  "IntraDoc — Tampilan Pasien": "IntraDoc — Patient View",
   Dokter: "Doctors",
   Pasien: "Patients",
-  "Kelola jadwal, catat SOAP, kirim e-resep — semua dari satu aplikasi.":
-    "Manage schedules, write SOAP notes, send e-prescriptions — all from one app.",
-  "Booking janji temu, telemedisin, akses rekam medis, pantau kesehatan harian.":
-    "Appointment booking, telemedicine, medical record access, daily health tracking.",
   "Dua sisi, satu platform — untuk pasien dan dokter.": "Two sides, one platform — for patients and doctors.",
   "Booking Janji Temu via Mobile": "Mobile Appointment Booking",
   "Konsultasi Dokter Online": "Online Doctor Consultation",
@@ -749,8 +734,6 @@ export const EN: Record<string, string> = {
   "Terhubung dengan Lab, Farmasi & Jaringan": "Connect with Labs, Pharmacies & Networks",
   "Standar Data HL7 FHIR R4": "HL7 FHIR R4 Data Standards",
   "Dokter dan pasien melihat aplikasi IntraDoc di tablet": "A doctor and patient viewing the IntraDoc app on a tablet",
-  "Tampilan aplikasi pasien: janji temu, konsultasi, resep, lab, riwayat, laporan, SpO2 98%, detak jantung 72 bpm":
-    "Patient app view: appointments, consultations, prescriptions, lab, history, reports, SpO2 98%, heart rate 72 bpm",
   "Pemimpin berpengalaman yang mendorong transformasi digital kesehatan Indonesia.":
     "Experienced leaders driving Indonesia's digital health transformation.",
   "Para spesialis kesehatan kami yang mendukung transformasi layanan kesehatan digital Indonesia.":

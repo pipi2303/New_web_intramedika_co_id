@@ -24,16 +24,6 @@ export const integrations = [
   { name: "Mobile JKN", description: "Layanan dan informasi peserta.", visible: true },
 ].filter((item) => item.visible);
 
-// Fixed snapshot keeps the demo reproducible across time zones and static exports.
-export const snapshot = "2026-12-14";
-export const periods = [
-  ["Hari Ini", snapshot],
-  ["7 Hari Terakhir", "2026-12-08"],
-  ["Bulan Ini", "2026-12-01"],
-  ["3 Bulan Terakhir", "2026-09-15"],
-  ["Tahun Ini", "2026-01-01"],
-  ["Rentang Kustom", "2026-12-01"],
-];
 export const screenings = ["Tanpa risiko terdeteksi", "Perlu pemantauan", "Prioritas tindak lanjut"];
 export const ages = ["0–5", "6–17", "18–39", "40–59", "≥60"];
 export const findings = [
@@ -77,37 +67,23 @@ function distribute(total: number) {
   });
 }
 
-const day = 86400000;
-export function dashboard(start: string, end: string) {
-  const days = 1 + (Date.parse(end) - Date.parse(start)) / day;
-  const offset = (Date.parse(snapshot) - Date.parse(end)) / day;
-  const change = Math.log2(days / 14) - offset / 60;
-  const total = Math.round(((128450 * days) / 14) * (1 - offset / 1200));
-  const done = Math.round(total * (110982 / 128450 + change * 0.004));
-  const risk = Math.round(done * (24319 / 110982 - change * 0.002));
-  const follow = Math.round(risk * (17892 / 24319 + change * 0.006));
-  const coverage = 72.8 + change * 1.6;
-  const riskTenths = Math.round((risk / done) * 1000);
-  const priority = Math.round(57 - change * 0.6);
-  const trend = [48, 54, 60, 65, 72.8].map((value, i) => {
-    const date = new Date(end);
-    date.setUTCDate(1);
-    date.setUTCMonth(date.getUTCMonth() + i - 4);
-    return { date, value: value + change * 1.6 };
-  });
-  return {
-    total,
-    done,
-    risk,
-    follow,
-    coverage,
-    trend,
-    growth: 12.6 + change * 0.8,
-    distribution: [1000 - riskTenths, riskTenths - priority, priority].map((v) => v / 10),
-    ageRates: [68.5, 71.9, 74.8, 77.6, 69.3].map((v) => v + change * 1.6),
-    findingRates: [18.4, 11.9, 11.6, 8.9, 6.8].map((v) => v - change * 0.2),
-    performance: [95.2, 92.6, 88.4, 86.1, 83.7].map((v) => v + change * 0.7),
-    regions: distribute(total),
-  };
-}
-export type Report = ReturnType<typeof dashboard>;
+const total = 128450;
+const coverage = 72.8;
+export const dashboard = {
+  total,
+  done: 110982,
+  risk: 24319,
+  follow: 17892,
+  coverage,
+  trend: [48, 54, 60, 65, coverage].map((value, i) => ({
+    date: new Date(Date.UTC(2026, 7 + i, 1)),
+    value,
+  })),
+  growth: 12.6,
+  distribution: [78.1, 16.2, 5.7],
+  ageRates: [68.5, 71.9, 74.8, 77.6, 69.3],
+  findingRates: [18.4, 11.9, 11.6, 8.9, 6.8],
+  performance: [95.2, 92.6, 88.4, 86.1, 83.7],
+  regions: distribute(total),
+};
+export type Report = typeof dashboard;

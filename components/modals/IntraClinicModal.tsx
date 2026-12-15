@@ -2,12 +2,11 @@
 
 import { useLang } from "@/lib/i18n";
 import Icon from "@/components/Icon";
+import PlatformCloseButton from "./PlatformCloseButton";
 import Modal from "@/components/Modal";
-import { useModal } from "@/components/ModalProvider";
 
 export default function IntraClinicModal() {
   const { t } = useLang();
-  const { openContact, closeModal } = useModal();
 
   return (
     <Modal
@@ -16,14 +15,7 @@ export default function IntraClinicModal() {
       className="modal p-0 m-auto w-[calc(100%-1.5rem)] max-w-6xl max-h-[92vh] rounded-3xl bg-white shadow-2xl backdrop:bg-slate-900/55 backdrop:backdrop-blur-sm"
     >
       <div className="relative px-5 py-8 md:px-10 md:py-10">
-        <button
-          type="button"
-          onClick={closeModal}
-          aria-label={t("Tutup")}
-          className="absolute z-20 top-4 right-4 md:top-5 md:right-5 w-11 h-11 rounded-full bg-green-100 text-g9 hover:bg-[#16a316] hover:text-white grid place-items-center transition outline-none focus-visible:ring-4 focus-visible:ring-green-300"
-        >
-          <Icon name="x" className="w-5 h-5" />
-        </button>
+        <PlatformCloseButton />
         <div className="grid lg:grid-cols-[1fr_1.05fr] gap-8 items-center">
           <div>
             <span className="inline-flex items-center gap-2 text-sm md:text-base font-extrabold tracking-wide px-5 py-1.5 rounded-full bg-green-100 text-[#0b4a26]">

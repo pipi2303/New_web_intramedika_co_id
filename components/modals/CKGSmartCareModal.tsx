@@ -3,10 +3,8 @@
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import {
-  CalendarCheck,
   ChartColumnIncreasing,
   Check,
-  ChevronDown,
   ClipboardCheck,
   ClipboardList,
   HeartPulse,
@@ -17,12 +15,12 @@ import {
   TriangleAlert,
   UserRound,
   UsersRound,
-  X,
 } from "lucide-react";
+import PlatformCloseButton from "./PlatformCloseButton";
 import Modal from "@/components/Modal";
 import { useModal } from "@/components/ModalProvider";
 import { useLang } from "@/lib/i18n";
-import { benefits, features, integrations, dashboard, periods, snapshot, integer, decimal, percent, type Report } from "./ckg/data";
+import { benefits, features, integrations, dashboard, integer, decimal, percent, type Report } from "./ckg/data";
 import Analytics from "./ckg/Analytics";
 import s from "./ckg/modal.module.css";
 
@@ -67,15 +65,10 @@ function Narrative() {
   );
 }
 
-function Summary({ data: d, monthly }: { data: Report; monthly: boolean }) {
+function Summary({ data: d }: { data: Report }) {
   const { t } = useLang();
   const cards = [
-    [
-      UsersRound,
-      t("Total Peserta"),
-      integer(d.total),
-      "↑ " + percent(d.growth) + " " + (monthly ? t("vs bulan lalu") : t("vs periode lalu")),
-    ],
+    [UsersRound, t("Total Peserta"), integer(d.total), "↑ " + percent(d.growth) + " " + t("vs bulan lalu")],
     [ClipboardCheck, t("Pemeriksaan Selesai"), integer(d.done), percent((d.done / d.total) * 100) + " " + t("dari peserta")],
     [
       Target,
@@ -135,13 +128,7 @@ function Features() {
 }
 
 function Dashboard() {
-  const { lang, t } = useLang();
-  const [period, setPeriod] = useState(2);
-  const [range, setRange] = useState([periods[2][1], snapshot]);
-  const custom = period === 5;
-  const [start, end] = custom ? range : [periods[period][1], snapshot];
-  const data = dashboard(start, end);
-  const date = new Intl.DateTimeFormat(lang, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  const { t } = useLang();
   return (
     <section className={s.dashboard}>
       <header>
@@ -150,56 +137,23 @@ function Dashboard() {
           {t("Dashboard Program")} <small>{t("Data Ilustratif")}</small>
           <h3>{t("Cek Kesehatan Gratis (CKG)")}</h3>
         </div>
-        <label>
-          <CalendarCheck size={19} />
-          <select aria-label={t("Periode laporan")} value={period} onChange={(e) => setPeriod(Number(e.target.value))}>
-            {periods.map(([name, from], i) => (
-              <option key={name} value={i}>
-                {t(name)}
-                {i === 2 ? " (1–" + date.format(new Date(snapshot)) + ")" : i === 0 ? " (" + date.format(new Date(from)) + ")" : ""}
-              </option>
-            ))}
-          </select>
-          <ChevronDown size={16} />
-        </label>
       </header>
-      {custom && (
-        <div className={s.dates}>
-          {range.map((value, i) => (
-            <label key={i}>
-              {i ? t("Sampai") : t("Dari")}
-              <input
-                type="date"
-                min={i ? start : "2026-01-01"}
-                max={i ? snapshot : end}
-                value={value}
-                onChange={(e) => {
-                  if (e.target.validity.valid && e.target.value) setRange(i ? [start, e.target.value] : [e.target.value, end]);
-                }}
-              />
-            </label>
-          ))}
-        </div>
-      )}
-      <Summary data={data} monthly={period === 2} />
-      <Analytics data={data} />
+      <Summary data={dashboard} />
+      <Analytics data={dashboard} />
       <Features />
     </section>
   );
 }
 
 export default function CKGSmartCareModal() {
-  const { openId, closeModal } = useModal();
+  const { openId } = useModal();
   const body = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (openId === "m-ckg") body.current?.scrollTo(0, 0);
   }, [openId]);
-  const { t } = useLang();
   return (
     <Modal id="m-ckg" className={s.dialog} aria-labelledby="ckg-title">
-      <button className={s.close} aria-label={t("Tutup")} onClick={() => closeModal("m-ckg")}>
-        <X />
-      </button>
+      <PlatformCloseButton compact />
       <div className={s.layout} ref={body}>
         <Narrative />
         <Dashboard />
